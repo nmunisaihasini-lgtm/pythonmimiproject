@@ -1,0 +1,52 @@
+[
+    {
+        "train": "Express 101",
+        "journey_date": "2026-12-05",
+        "chart_date": "2026-12-04"
+    },
+    {
+        "train": "Express 102",
+        "journey_date": "2026-12-06",
+        "chart_date": "2026-12-05"
+    },
+    {
+        "train": "Express 103",
+        "journey_date": "2026-12-07",
+        "chart_date": "2026-12-06"
+    },
+    {
+        "train": "Express 104",
+        "journey_date": "2026-12-08",
+        "chart_date": "2026-12-07"
+    },
+    {
+        "train": "Express 105",
+        "journey_date": "2026-12-09",
+        "chart_date": "2026-12-08"
+    },
+    {
+        "train": "Express 106",
+        "journey_date": "2026-12-10",
+        "chart_date": "2026-12-09"
+    },
+    {
+        "train": "Express 107",
+        "journey_date": "2026-12-11",
+        "chart_date": "2026-12-10"
+    },
+    {
+        "train": "Express 108",
+        "journey_date": "2026-12-12",
+        "chart_date": "2026-12-11"
+    },
+    {
+        "train": "Express 109",
+        "journey_date": "2026-12-13",
+        "chart_date": "2026-12-12"
+    },
+    {
+        "train": "Express 110",
+        "journey_date": "2026-12-14",
+        "chart_date": "2026-12-13"
+    }
+]
